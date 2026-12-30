@@ -17,7 +17,7 @@ installButton.addEventListener("click", async () => {
   try {
     await prompt.prompt();
   } catch {
-    installStatus.textContent = "Gunakan menu browser untuk memasang Laporan All Kebun.";
+    installStatus.textContent = "Gunakan menu browser untuk memasang Sistem Perkebunan.";
     installStatus.hidden = false;
   }
 });

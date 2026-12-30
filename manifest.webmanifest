@@ -1,7 +1,7 @@
 {
   "id": "/laporan-all-kebun/",
-  "name": "Laporan All Kebun",
-  "short_name": "Laporan All Kebun",
+  "name": "Sistem Perkebunan",
+  "short_name": "Sistem Perkebunan",
   "description": "Portal aplikasi dan laporan PT VIGU FARM INDONESIA",
   "lang": "id",
   "start_url": "./",

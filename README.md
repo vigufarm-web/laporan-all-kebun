@@ -1,4 +1,4 @@
-# Laporan All Kebun — PT VIGU FARM INDONESIA
+# Sistem Perkebunan — PT VIGU FARM INDONESIA
 
 Portal tautan laporan dan aplikasi operasional kebun, termasuk Absensi Karyawan dan Dana Kebun. Situs statis tanpa database atau kredensial.
 
